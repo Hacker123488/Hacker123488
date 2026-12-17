@@ -19,12 +19,11 @@ Here are some ideas to get you started:
 
 # Md Zafar Iqubal
 
-**ECE @ NIT Patna '28 (`8.90 CGPA`) · Systems, Full-Stack & Applied ML**
+**ECE @ NIT Patna '28 
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Hacker123488&style=flat-square&color=58a6ff)](https://github.com/Hacker123488)
 [![GitHub Followers](https://img.shields.io/github/followers/Hacker123488?style=flat-square&logo=github&color=238636&label=Followers)](https://github.com/Hacker123488?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mdzafariqubal-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mdzafariqubal/)
-[![Email](https://img.shields.io/badge/Email-zafariqubal920@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zafariqubal920@gmail.com)
 
 </div>
 
