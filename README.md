@@ -40,7 +40,12 @@
 ---
 
 ### GitHub Overview
-
 <div align="center">
   <a href="https://github.com/Hacker123488">
-    <img src="
+    <img src="https://github-readme-stats.vercel.app/api?username=Hacker123488&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff" height="165" alt="Hacker123488 GitHub Stats" />
+  </a>
+  <a href="https://github.com/Hacker123488">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hacker123488&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e" height="165" alt="Top Languages" />
+  </a>
+</div>
+
